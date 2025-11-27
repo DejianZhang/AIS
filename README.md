@@ -6,9 +6,9 @@ This repository contains code for the paper _Canny operator based artifact ident
 
 ### "statue" 
 
-- Description: TOF data of retroreflective letters placed at a distance of approximately 0.8m from the wall.
+- Description: TOF data of a white stone statue placed at a distance of approximately 1 m from the wall.
 - Resolution: 64 x 64
-- Scanned Area: 0.8 m x 0.8 m planar wall
+- Scanned Area: 2 m x 2 m planar wall
 - Acquisition Method: Experiment 
 
 ## Code
